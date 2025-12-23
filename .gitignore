@@ -1,0 +1,39 @@
+# --- 系统与缓存文件 ---
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.vscode/
+
+# --- 1. 模型权重 (忽略内容，保留目录) ---
+fgclip2-base/*
+!fgclip2-base/.gitkeep
+fgclip2-large/*
+!fgclip2-large/.gitkeep
+
+# --- 2. 原始数据集 (忽略内容，保留目录) ---
+data_cifar100/*
+!data_cifar100/.gitkeep
+flowers_data/*
+!flowers_data/.gitkeep
+tiny-imagenet-200/*
+!tiny-imagenet-200/.gitkeep
+features_cache/*.pt
+features_cache_tiny/*.pt
+features_cache/*
+features_cache_tiny/*
+features_cache/*.pt
+features_cache_tiny/*.pt
+features_cache/*
+features_cache_tiny/*
+features_cache/*.pt
+features_cache_tiny/*.pt
+features_cache/*
+features_cache_tiny/*
+!features_cache_tiny/.gitkeep
+features_cache/*.pt
+features_cache_tiny/*.pt
+features_cache/*
+\!features_cache/.gitkeep
+features_cache_tiny/*
+\!features_cache_tiny/.gitkeep
